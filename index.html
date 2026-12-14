@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time Flow Tilt サポート</title>
+<meta name="description" content="Time Flow Tilt の使い方。iPhone を傾けて、撮った映像の時間の断面を探るカメラアプリです。">
+<link rel="alternate" hreflang="ja" href="https://ryufurusawa.github.io/timeflowtilt/">
+<link rel="alternate" hreflang="en" href="https://ryufurusawa.github.io/timeflowtilt/en/">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<nav class="lang" aria-label="言語">
+  <a href="index.html" aria-current="page" lang="ja">日本語</a>
+  <span aria-hidden="true">/</span>
+  <a href="en/index.html" lang="en">English</a>
+</nav>
+
+<header>
+  <div class="brand">
+    <img src="icon.png" alt="Time Flow Tilt のアイコン" width="68" height="68">
+    <div>
+      <h1>Time Flow Tilt</h1>
+      <p class="tagline">傾けて、時間の断面を探るカメラ</p>
+    </div>
+  </div>
+</header>
+
+<p>
+  iPhone を傾けると、<strong>画面の場所ごとに違う時刻が映る</strong>カメラです。
+</p>
+<p>
+  Time Flow Tilt は、カメラの映像を、横・縦・時間の<strong>立体</strong>としてためています。ふつうの動画は、その立体をまっすぐ切った断面を、順番に見ているものです。iPhone を傾けると断面も傾き、画面の片側には少し前の時刻が、反対側には新しい時刻が映ります。
+</p>
+<p>
+  止まっているものはそのままに、動いているものだけが、伸びたり縮んだりします。撮ってすぐに、撮った時間の中を、傾けながら探れます。
+</p>
+
+<p>
+  <span class="pill">App Store 公開準備中</span>
+  <span class="pill">iPhone・iOS 17.2 以降</span>
+</p>
+
+<div class="shots">
+  <figure>
+    <img src="shots/live-ja.jpg" width="599" height="1304" loading="lazy" alt="傾けていない画面。猫がふつうの形で映っている。角度の表示は −1°">
+    <figcaption>まっすぐ：ふつうの映像</figcaption>
+  </figure>
+  <figure>
+    <img src="shots/tilt-ja.jpg" width="599" height="1304" loading="lazy" alt="右へ 60° 傾けた画面。歩く猫の胴と足が横に長く伸びて、後ろの草や座っている黒猫はそのまま">
+    <figcaption>傾ける：動いている猫だけが伸びる</figcaption>
+  </figure>
+  <figure>
+    <img src="shots/volume-ja.jpg" width="599" height="1304" loading="lazy" alt="立体グラフを出した画面。箱の中に、斜めの断面が映像の板として見える">
+    <figcaption>立体グラフ：箱の中の断面が見える</figcaption>
+  </figure>
+</div>
+
+<nav class="toc" aria-label="目次">
+  <ol>
+    <li><a href="#start">使い方</a></li>
+    <li><a href="#gestures">指の操作</a></li>
+    <li><a href="#buttons">下のボタン</a></li>
+    <li><a href="#strips">帯とつまみ</a></li>
+    <li><a href="#tips">見つけるコツ</a></li>
+    <li><a href="#faq">よくある質問</a></li>
+    <li><a href="#requirements">動作環境</a></li>
+    <li><a href="#contact">お問い合わせ</a></li>
+  </ol>
+</nav>
+
+<h2 id="start">1. 使い方</h2>
+<ol class="steps">
+  <li><p>アプリを開くと、カメラの映像が出ます。映像は、直近の最長 15 秒がたまり続けます。</p></li>
+  <li><p>iPhone を<strong>左右に傾けます</strong>。断面が回り、画面の場所ごとに違う時刻が映ります。上の数字が、いまの角度です。</p></li>
+  <li><p>おもしろい瞬間が来たら「<strong>撮る</strong>」を押します。ためた映像が止まり、その中をくり返しながら、好きなだけ傾けて探れます。音量ボタンやカメラコントロールでも撮れます。</p></li>
+  <li><p>「ライブへ」で、カメラに戻ります。</p></li>
+</ol>
+<p>
+  写真ライブラリにある動画でも、同じように探れます。下の「写真の動画」から選んでください。
+</p>
+
+<h2 id="gestures">2. 指の操作</h2>
+<table>
+  <tr><th>操作</th><th>はたらき</th></tr>
+  <tr><td>ドラッグ</td><td>断面の位置をずらします。</td></tr>
+  <tr><td>ピンチ</td><td>断面に入る時間の幅を変えます。つまむと幅が広がり、端と端の時刻の差が大きくなります。広げると幅が狭くなります。</td></tr>
+  <tr><td>タップ</td><td>ボタンを隠して、映像だけにします。もう一度タップで戻ります。</td></tr>
+</table>
+
+<h2 id="buttons">3. 下のボタン</h2>
+<table>
+  <tr><th>ボタン</th><th>はたらき</th></tr>
+  <tr><td>写真の動画</td><td>写真ライブラリの動画を読み込みます。長い動画は、頭から入る分だけを読み込みます。</td></tr>
+  <tr><td>0° に</td><td>いまの iPhone の向きを 0°（まっすぐ）にします。持ち方を変えたときに。</td></tr>
+  <tr><td>撮る<br>ライブへ</td><td>「撮る」は、ためた映像を止めて探ります。撮った映像や動画を見ているときは「ライブへ」に変わり、カメラに戻ります。</td></tr>
+  <tr><td>縦スリット<br>横スリット</td><td>時刻が変わっていく向きを切り替えます。縦スリットは左右で、横スリットは上下で時刻が変わります。</td></tr>
+  <tr><td>立体グラフ</td><td>映像の立体と、いま見ている断面を図で出します。図は指で回せて、2 回タップで元の向きに戻ります。</td></tr>
+</table>
+<p>画面の左上の <strong>ⓘ</strong> から、アプリの中でも同じ説明を読めます。</p>
+
+<h2 id="strips">4. 帯とつまみ</h2>
+<table>
+  <tr><th>名前</th><th>はたらき</th></tr>
+  <tr><td>軸</td><td>断面が回る中心の場所です。黄色い印を動かすと、その場所を中心に回るようになります。</td></tr>
+  <tr><td>中心の進み</td><td>断面が時間の中を進む速さ（−1〜2）。1 で実時間、0 で止まり、マイナスで逆に進みます。「今へ」「頭へ」で端へ戻ります。</td></tr>
+  <tr><td>前後の傾き</td><td>iPhone を前後に傾けたときのはたらき。「幅を変える」は断面に入る時間の幅を、「時刻を動かす」は見ている時刻を変えます。「使わない」で切れます。</td></tr>
+</table>
+<div class="note">
+  <p>「断面が、映像の … 秒より前まで届いています」と出たら、断面が、ためた映像の外まで届いています。「収まる幅にする」を押すと、収まるところまで幅を縮めます。</p>
+</div>
+
+<h2 id="tips">5. 見つけるコツ</h2>
+<ul>
+  <li><strong>横へ動くものを撮る：</strong>歩く人や動物、自転車、電車、流れる水。縦スリットでは、左右に動くものがよく伸び縮みします。</li>
+  <li><strong>縦に動くものは横スリットで：</strong>落ちる水、上下に動くものに向いています。</li>
+  <li><strong>逆にも傾ける：</strong>動く向きと同じ側に傾けると伸び、逆側に傾けると縮みます。</li>
+  <li><strong>伸びすぎたら：</strong>ピンチで広げて、時間の幅を狭くします。</li>
+</ul>
+<div class="shots">
+  <figure>
+    <img src="shots/captured-ja.jpg" width="599" height="1304" loading="lazy" alt="撮った映像を傾けて探っている画面。猫の前足が長く弧を描いている">
+    <figcaption>撮ったあとも、傾けてくり返し探れる</figcaption>
+  </figure>
+</div>
+
+<h2 id="faq">6. よくある質問</h2>
+<h3>動画として保存したい</h3>
+<p>いまの版には、動画を書き出す機能はありません。残したいときは、iPhone の画面収録をお使いください。画面をタップするとボタンが隠れ、映像だけを収録できます。</p>
+<h3>撮った映像が消えた</h3>
+<p>「ライブへ」を押すか、アプリを終了すると、撮った映像は消えます。</p>
+<h3>段のような縞が見える</h3>
+<p>速く動くものを大きく傾けて見ると、1 コマごとの時刻の違いが、細い段になって見えます。ピンチで広げて時間の幅を狭くすると、なめらかになります。</p>
+<h3>15 秒もたまらない</h3>
+<p>ためられる長さは、iPhone の空いているメモリに合わせて短くなることがあります。</p>
+<h3>音は録れますか</h3>
+<p>いいえ。このアプリは映像だけを扱い、マイクは使いません。</p>
+<h3>カメラが映らない</h3>
+<p>iPhone の設定アプリで Time Flow Tilt を開き、「カメラ」をオンにしてください。カメラを許可しなくても、写真ライブラリの動画は探れます。</p>
+
+<h2 id="requirements">7. 動作環境</h2>
+<ul>
+  <li>iPhone、iOS 17.2 以降</li>
+  <li>画面の言葉は日本語と英語です。iPhone の言語に合わせて切り替わります。</li>
+  <li>App Store 公開準備中です</li>
+</ul>
+<p>時間の流れの形を自分で描いて、映像を作り込み、書き出すには、<a href="https://ryufurusawa.github.io/timeflowsketch/">Time Flow Sketch</a> があります。</p>
+
+<h2 id="contact">8. お問い合わせ</h2>
+<p>不具合のご報告・ご要望は、下記までお願いします。iPhone の機種と iOS のバージョン、再現の手順を添えていただけると助かります。</p>
+<ul>
+  <li>GitHub：<a href="https://github.com/RyuFurusawa/timeflowtilt/issues">github.com/RyuFurusawa/timeflowtilt/issues</a></li>
+</ul>
+<p>データの扱いについては、<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<footer>
+  <p><a href="index.html">サポート</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="en/index.html" lang="en">English</a></p>
+  <p>Time Flow Tilt ・ 古澤龍</p>
+</footer>
+</div>
+</body>
+</html>
