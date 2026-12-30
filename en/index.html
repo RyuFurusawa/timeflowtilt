@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Time Flow Tilt Support</title>
-<meta name="description" content="How to use Time Flow Tilt, a camera for iPhone and iPad that lets you explore slices through time by tilting.">
+<meta name="description" content="How to use Time Flow Tilt, a camera for iPhone and iPad that shifts time across the screen as you tilt.">
 <link rel="alternate" hreflang="ja" href="https://ryufurusawa.github.io/timeflowtilt/">
 <link rel="alternate" hreflang="en" href="https://ryufurusawa.github.io/timeflowtilt/en/">
 <link rel="icon" href="../icon.png">
@@ -24,7 +24,7 @@
     <img src="../icon.png" alt="Time Flow Tilt icon" width="68" height="68">
     <div>
       <h1>Time Flow Tilt</h1>
-      <p class="tagline">Tilt to explore slices through time</p>
+      <p class="tagline">Tilt to shift time</p>
     </div>
   </div>
 </header>
@@ -33,10 +33,10 @@
   A camera that shows <strong>a different moment in each part of the screen</strong> when you tilt your iPhone or iPad.
 </p>
 <p>
-  Time Flow Tilt holds the camera picture as a <strong>solid block</strong> of width, height and time. Ordinary video is what you see when you cut that block straight across, one slice after another. Tilt your device and the slice tilts too: one side of the screen shows a slightly earlier moment, the other side a later one.
+  Time Flow Tilt holds the camera picture as a <strong>solid block</strong> of width, height and time. Ordinary video is what you see when you cut that block straight across, one slice after another. Tilt your device and the slice tilts too, so different times appear on the screen at once: one side of the screen shows a slightly earlier moment, the other side a later one.
 </p>
 <p>
-  Things that stay still look the same. Only what moves stretches or shrinks. Grab what just happened, then tilt your way through that time.
+  Things that stay still and things that move stretch and shrink with the tilt of the slice. Use the live camera or a video from your photo library.
 </p>
 
 <p>
@@ -51,7 +51,7 @@
   </figure>
   <figure>
     <img src="../shots/tilt-en.jpg" width="599" height="1301" loading="lazy" alt="Tilted 55°: the walking cat’s body and leg stretch far sideways while the grass and a sitting black cat stay the same">
-    <figcaption>Tilted: only the moving cat stretches</figcaption>
+    <figcaption>Tilted: the walking cat stretches</figcaption>
   </figure>
   <figure>
     <img src="../shots/volume-en.jpg" width="599" height="1301" loading="lazy" alt="With the 3D view open: the tilted slice appears as a sheet of video inside a box">
@@ -75,12 +75,12 @@
 
 <h2 id="start">1. Getting started</h2>
 <ol class="steps">
-  <li><p>Open the app to see the live camera. The app always keeps the most recent video. It holds up to 15 seconds, depending on the <a href="#fps">frame rate</a> and how much memory your device has free.</p></li>
+  <li><p>Open the app to see the live camera. Tap <strong>Source</strong> to switch between the back and front cameras. The app always keeps the most recent video. It holds up to 15 seconds, depending on the <a href="#fps">frame rate</a> and how much memory your device has free.</p></li>
   <li><p><strong>Tilt your device</strong> left or right, forward or back, as if pushing one edge away from you. The slice turns, and each part of the screen shows a different moment. The number at the top is the current angle.</p></li>
-  <li><p>When something interesting has happened, tap <strong>Grab Recent</strong>. The app keeps the video stored up to that point and loops it, so you can keep tilting and exploring it. The volume buttons and Camera Control work too.</p></li>
-  <li><p>To go back to the camera, tap <strong>Source</strong> and choose <strong>Live Camera</strong>.</p></li>
+  <li><p>When something interesting has happened, tap <strong>Grab Recent</strong>. The app keeps the video stored up to that point and loops it, so you can keep tilting and watching. The volume buttons and Camera Control work too.</p></li>
+  <li><p>To go back to the camera, tap <strong>Source</strong> and choose <strong>Back Camera</strong> or <strong>Front Camera</strong>.</p></li>
 </ol>
-<p>You can explore videos from your photo library in the same way. Choose one with <strong>Open Video</strong>.</p>
+<p>You can tilt through videos from your photo library in the same way. Tap <strong>Source</strong> and choose <strong>Video from Photos</strong>.</p>
 
 <h2 id="gestures">2. Gestures</h2>
 <table>
@@ -93,16 +93,15 @@
 <h2 id="buttons">3. Buttons</h2>
 <table>
   <tr><th>Button</th><th>What it does</th></tr>
-  <tr><td>Open Video</td><td>Opens a video from your photo library. Of a long video, only as much as fits is loaded, from the beginning; use <a href="#range">Range</a> to choose another part. Shown with the live camera.</td></tr>
+  <tr><td>Source</td><td>Chooses what you watch as you tilt.<br><strong>Back Camera, Front Camera:</strong> the camera for live view. The front camera is shown mirrored, like a mirror.<br><strong>Webcam (iPad):</strong> connect a USB camera and its name appears in the list. Its picture stays landscape however you hold the iPad.<br><strong>Video from Photos:</strong> opens a video from your photo library. Of a long video, only as much as fits is loaded, from the beginning; use <a href="#range">Range</a> to choose another part.</td></tr>
   <tr><td>Reset to 0°</td><td>Makes the way you’re holding your device now count as 0° (straight). Use it after changing your grip.</td></tr>
-  <tr><td>Source</td><td>Takes the place of Open Video while you look at a video or footage you grabbed. Go back to the live camera or open another video.</td></tr>
-  <tr><td>Grab Recent</td><td>Keeps the video stored up to now and loops it so you can explore it. Shown only with the live camera.</td></tr>
+  <tr><td>Grab Recent</td><td>Keeps the video stored up to now and loops it. Shown only with the live camera.</td></tr>
   <tr><td>Slit direction</td><td>Chooses the direction in which time changes.<br><strong>Diagonal (the first setting):</strong> uses both tilts together. Time changes along slanted lines that follow the way you tilt.<br><strong>Vertical only:</strong> tilt your device left or right, and time changes from side to side.<br><strong>Horizontal only:</strong> tilt it forward or back, as if pushing the top or bottom edge away, and time changes from top to bottom.<br><strong>Auto, by tilt:</strong> switches to vertical slits when you tilt left or right and to horizontal slits when you tilt forward or back.<br>The mark beside the angle shows the direction in use.<br><strong>Lock X and Y:</strong> in the same menu. Everything stays where it is in the picture as you tilt, and only the time changes.</td></tr>
   <tr><td>3D View</td><td>Shows the block of video and the slice you’re looking at. Drag to turn it, and double-tap to reset it.</td></tr>
 </table>
 <p>The <strong>ⓘ</strong> button at the top left explains the same things inside the app.</p>
 <h3 id="fps">Frame rate (fps, at the top)</h3>
-<p>Chooses how many frames per second the live camera takes, always in Full HD. It starts at 240 fps, which stays smooth with fast motion and steep tilts but keeps a shorter stretch of video: about 8 seconds at most, compared with up to 15 at other rates. In dim light, a lower number gives a brighter picture. The rates you can choose depend on your model.</p>
+<p>Chooses how many frames per second the live camera takes, always in Full HD. It starts at 240 fps, which stays smooth with fast motion and steep tilts but keeps a shorter stretch of video: about 8 seconds at most, compared with up to 15 at other rates. In dim light, a lower number gives a brighter picture. The rates you can choose depend on your model and the camera.</p>
 
 <h3 id="sound">Sound (the speaker at the top right)</h3>
 <p>Sound plays along with the picture’s own flow of time. Held straight, you hear the original. Tilted, you hear sounds from a different moment in each part of the screen, layered together. Parts that move faster through time sound higher, slower parts sound lower, and parts that run backwards play in reverse.</p>
@@ -117,7 +116,7 @@
 <table>
   <tr><th>Name</th><th>What it does</th></tr>
   <tr><td>Axis</td><td>The place the slice turns around. Move the yellow marker and the slice turns around that place.</td></tr>
-  <tr><td>Speed</td><td>How fast the slice travels through time (−1 to 2). 1 is real time, 0 stands still, and negative values run backwards. Now or Start takes you back to the edge.</td></tr>
+  <tr><td>Speed</td><td>How fast the slice travels through time (−1 to 2). 1 is real time, 0 stands still, and −1 plays backwards. In live view, at 0 or below the app stops storing new video, so you can tilt through the held moment; above 0 it picks up again. Now or Start takes you back to the edge.</td></tr>
   <tr><td>Tilt forward/back →<br>Tilt left/right →</td><td>What tilting the other way does: forward or back with vertical slits, left or right with horizontal slits. “Time span” changes how much time fits in the slice, “Center time” moves the center of the slice in time, and “Off” does nothing. Not shown when the slit direction is set to Auto or Diagonal.</td></tr>
   <tr id="range"><td>Range</td><td>Chooses which part of an opened video, or of footage you grabbed, to use. Drag the ends to change the length and the middle to move it. The button on the right opens a full-screen view where you can choose while looking at the video and its section. Long ranges are loaded at a lower frame rate.</td></tr>
   <tr><td>Fold a row</td><td>Tap the mark at the right end of a row to fold it away. Tap its name below to bring it back.</td></tr>
@@ -139,8 +138,8 @@
 </ul>
 <div class="shots">
   <figure>
-    <img src="../shots/captured-en.jpg" width="599" height="1301" loading="lazy" alt="Exploring grabbed footage by tilting: the cat’s body flows into a long shape toward the right">
-    <figcaption>Keep tilting and exploring after you grab it</figcaption>
+    <img src="../shots/captured-en.jpg" width="599" height="1301" loading="lazy" alt="Tilting through grabbed footage: the cat’s body flows into a long shape toward the right">
+    <figcaption>Keep tilting after you grab it</figcaption>
   </figure>
   <figure>
     <img src="../shots/horizontal-en.jpg" width="599" height="1301" loading="lazy" alt="Tilted forward or back with horizontal slits: the cat’s body and legs stretch and shrink vertically">
@@ -159,8 +158,10 @@
 <p>At 240 fps it keeps about 8 seconds at most. For a longer stretch, choose a lower number with the fps button at the top of the screen. It can be shorter still depending on how much memory your device has free.</p>
 <h3>I can’t hear live sound</h3>
 <p>Live sound plays only while earphones are connected. If you still hear nothing, check that the speaker at the top right is on, and turn on Microphone for Time Flow Tilt in the Settings app.</p>
+<h3>My webcam isn’t listed</h3>
+<p>Webcams work on iPad only. Connect it, then tap Source and choose its name. If it is disconnected while in use, the app switches to the back camera.</p>
 <h3>The camera doesn’t appear</h3>
-<p>Open the Settings app, find Time Flow Tilt, and turn on Camera. You can explore videos from your library without allowing the camera.</p>
+<p>Open the Settings app, find Time Flow Tilt, and turn on Camera. You can watch videos from your library without allowing the camera.</p>
 
 <h2 id="requirements">8. Requirements</h2>
 <ul>
