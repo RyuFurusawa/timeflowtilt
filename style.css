@@ -81,3 +81,8 @@ footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line);
 .apps img { flex: none; width: 60px; height: 60px; border-radius: 14px; }
 
 li a { overflow-wrap: anywhere; }
+
+/* アプリの中と同じ形の印。文字の色と大きさに合わせる（icons.svg） */
+.ic { width: 1.3em; height: 1.3em; vertical-align: -.3em; margin-right: .3em; color: inherit; }
+.ic.solo { margin: 0 .1em; }
+.nb { white-space: nowrap; }   /* 印と名前が行末で離れないように */
