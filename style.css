@@ -72,3 +72,10 @@ summary { cursor: pointer; padding: 14px 0; font-weight: 600; }
 .pill.store { background: var(--key); border-color: var(--key); color: var(--on-key); font-weight: 600; text-decoration: none; padding: 5px 16px; }
 .pill.store:hover { background: var(--key-deep); border-color: var(--key-deep); }
 footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+
+/* 関連アプリ */
+.apps { list-style: none; padding: 0; }
+.apps li { margin: 0 0 18px; }
+.apps a { display: flex; gap: 16px; align-items: center; color: inherit; text-decoration: none; }
+.apps a:hover strong { text-decoration: underline; }
+.apps img { flex: none; width: 60px; height: 60px; border-radius: 14px; }
