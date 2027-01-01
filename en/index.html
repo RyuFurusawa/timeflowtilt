@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Time Flow Tilt Support</title>
-<meta name="description" content="How to use Time Flow Tilt, a camera that shifts time from left to right across the screen when you tilt your iPhone.">
+<meta name="description" content="How to use Time Flow Tilt, a camera app in which time begins to shift in the picture when you tilt your iPhone.">
 <link rel="alternate" hreflang="ja" href="https://ryufurusawa.github.io/timeflowtilt/">
 <link rel="alternate" hreflang="en" href="https://ryufurusawa.github.io/timeflowtilt/en/">
 <link rel="icon" href="../icon.png">
@@ -30,13 +30,13 @@
 </header>
 
 <p>
-  Tilt your iPhone, and <strong>time shifts from left to right</strong> across the screen.
+  Tilt your iPhone, and <strong>time begins to shift</strong> in the picture. As it does, still and moving things stretch and shrink. Observe the world from a different point of view.
 </p>
 <p>
-  Time Flow Tilt holds the picture from the camera as a <strong>solid block</strong> of width, height and time. Ordinary video is what you see when you cut that block straight across. Tilt your device and the slice tilts too, so different times appear on the screen at once.
+  Hold your iPhone straight and you see ordinary video. The further you tilt it, the further time shifts. How you tilt matters too: tilt it sideways or up and down, and time shifts in a different way.
 </p>
 <p>
-  Things that stay still and things that move stretch and shrink with the tilt of the slice. Open a video you already have and watch it as you tilt. It works with the live camera too.
+  Open a video you already have and tilt as you watch. It works with the live camera too.
 </p>
 
 <p>
@@ -75,16 +75,17 @@
 
 <h2 id="start">1. Getting started</h2>
 <ol class="steps">
-  <li><p>Open the app to see the camera. It always keeps the most recent video.</p><p>Or use a video you’ve already taken, from your photo library. Tap the <strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#photos"/></svg>Source</span></strong> button at the bottom left, then <strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#photos"/></svg>Video</span> from Photos</strong>, and choose the video you want.</p></li>
-  <li><p><strong>Tilt your device</strong> left or right, forward or back, as if pushing one edge away from you. The slice turns, and time shifts across the screen. The number at the top is the current angle.</p></li>
+  <li><p>Open the app to see the camera. It always keeps the most recent video.</p><p>Or use a video you’ve already taken, from your photo library. Tap the <strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#photos"/></svg>Source</span></strong> button at the bottom left, then <strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#photos"/></svg>Choose a video</span> (Photo Library)</strong>, and pick the one you want.</p></li>
+  <li><p><strong>Tilt your device</strong> left or right, forward or back, as if pushing one edge away from you. The further you tilt, the further time shifts across the screen. The number at the top is the current angle.</p></li>
   <li><p>A video you open plays in a loop. Set <a href="#strips">Speed</a> to 0 to stop it and tilt through the held moment, or to −1 to play backwards.</p></li>
   <li><p>While you’re viewing the camera, tap <strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#grab"/></svg>Grab Recent</span></strong> at the bottom to take in the video kept up to that point, then tilt through it like a video you’ve already taken. The volume buttons and Camera Control work too.</p></li>
 </ol>
+<p>The app keeps video as a solid block of width, height and time. What you see on the screen is a cut through that block. This page calls it the <strong>slice</strong>.</p>
 
 <h2 id="buttons">2. Buttons</h2>
 <table>
   <tr><th>Button</th><th>What it does</th></tr>
-  <tr><td><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#photos"/></svg>Source</span></td><td>Chooses what you watch as you tilt.<br><strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#photos"/></svg>Video</span> from Photos:</strong> opens a video from your photo library. Of a long video, only as much as fits is loaded, from the beginning; use <a href="#range">Range</a> to choose another part.<br><strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#camera"/></svg>Back Camera,</span> <span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#person"/></svg>Front Camera:</span></strong> the camera for live view. The front camera is shown mirrored, like a mirror.<br><strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#webcam"/></svg>Webcam</span> (iPad):</strong> connect a USB camera and its name appears in the list. Its picture stays landscape however you hold the iPad.</td></tr>
+  <tr><td><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#photos"/></svg>Source</span></td><td>Chooses what you watch as you tilt.<br><strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#photos"/></svg>Choose a video</span> (Photo Library):</strong> opens a video from your photo library. Of a long video, only as much as fits is loaded, from the beginning; use <a href="#range">Range</a> to choose another part.<br><strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#camera"/></svg>Back Camera,</span> <span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#person"/></svg>Front Camera:</span></strong> the camera for live view. The front camera is shown mirrored, like a mirror.<br><strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#webcam"/></svg>Webcam</span> (iPad):</strong> connect a USB camera and its name appears in the list. Its picture stays landscape however you hold the iPad.</td></tr>
   <tr><td><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#zero"/></svg>Reset to 0°</span></td><td>Makes the way you’re holding your device now count as 0° (straight). Use it after changing your grip.</td></tr>
   <tr><td><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#grab"/></svg>Grab Recent</span></td><td>Keeps the video stored up to now and loops it. Shown only with the live camera.</td></tr>
   <tr><td><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#diagonal"/></svg>Slit direction</span></td><td>Chooses the direction in which time changes.<br><strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#diagonal"/></svg>Diagonal</span> (the first setting):</strong> uses both tilts together. Time changes along slanted lines that follow the way you tilt.<br><strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#vertical"/></svg>Vertical only:</span></strong> tilt your device left or right, and time changes from side to side.<br><strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#horizontal"/></svg>Horizontal only:</span></strong> tilt it forward or back, as if pushing the top or bottom edge away, and time changes from top to bottom.<br><strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#auto"/></svg>Auto, by tilt:</span></strong> switches to vertical slits when you tilt left or right and to horizontal slits when you tilt forward or back.<br>The mark beside the angle shows the direction in use.<br><strong><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#lock"/></svg>Lock X and Y:</span></strong> in the same menu. Everything stays where it is in the picture as you tilt, and only the time changes.</td></tr>
@@ -107,10 +108,11 @@
 <table>
   <tr><th>Name</th><th>What it does</th></tr>
   <tr><td>Axis</td><td>The place the slice turns around. Move the yellow marker and the slice turns around that place.</td></tr>
+  <tr><td>Timeline</td><td>Shows where the current slice sits within the length of the video. The yellow line is the time the slice covers, and the upright mark is its center. Live, the line grows from the left as video is recorded.</td></tr>
   <tr><td>Speed</td><td>How fast the slice travels through time (−1 to 2). 1 is real time, 0 stands still, and −1 plays backwards. In live view, at 0 or below the app stops storing new video, so you can tilt through the held moment; above 0 it picks up again. Now or Start takes you back to the edge.</td></tr>
   <tr><td>Tilt forward/back →<br>Tilt left/right →</td><td>What tilting the other way does: forward or back with vertical slits, left or right with horizontal slits. “Time span” changes how much time fits in the slice, “Center time” moves the center of the slice in time, and “Off” does nothing. Not shown when the slit direction is set to Auto or Diagonal.</td></tr>
   <tr id="range"><td>Range</td><td>Chooses which part of an opened video, or of footage you grabbed, to use. Drag the ends to change the length and the middle to move it. The <span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#range"/></svg>button on the right</span> opens a full-screen view where you can choose while looking at the video and its section. Long ranges are loaded at a lower frame rate.</td></tr>
-  <tr><td><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#fold"/></svg>Fold a row</span></td><td>Tap the mark at the right end of a row to fold it away. Tap its name below to bring it back.</td></tr>
+  <tr><td><span class="nb"><svg class="ic" aria-hidden="true"><use href="../icons.svg#fold"/></svg>Fold a row</span></td><td>Tap the mark at the right end of a row, or of the axis strip, to fold it away. Tap its name below to bring it back.</td></tr>
 </table>
 <div class="note">
   <p>“The slice reaches past the … seconds of video” means the slice goes beyond the stored video. Tap “Fit” to narrow the time span until it fits.</p>
